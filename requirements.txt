@@ -1,0 +1,8 @@
+numpy==2.4.4
+scipy==1.16.0
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.10.8
+threadpoolctl==3.5.0
+openpyxl==3.1.5
+xlrd==2.0.2

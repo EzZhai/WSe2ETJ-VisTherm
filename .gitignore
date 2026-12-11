@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+outputs/
+data/
+*.7z
+*.zip
+*.joblib
