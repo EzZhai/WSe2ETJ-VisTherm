@@ -1,0 +1,2 @@
+scene_id,reflectance_path,toa_path,rgb_path,label_path,metadata_path
+ENMAP_SCENE_ID,scenes/ENMAP_SCENE_ID/reflectance.npy,scenes/ENMAP_SCENE_ID/toa.npy,scenes/ENMAP_SCENE_ID/rgb.npy,scenes/ENMAP_SCENE_ID/labels.npy,scenes/ENMAP_SCENE_ID/metadata.xml

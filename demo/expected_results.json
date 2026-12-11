@@ -1,0 +1,61 @@
+{
+  "seed": 4201,
+  "samples": {
+    "train": 150,
+    "validation": 50,
+    "test": 256
+  },
+  "candidate_channels": 196,
+  "selected_indices": [
+    0,
+    12,
+    16,
+    115,
+    118,
+    119,
+    122,
+    125,
+    126,
+    195
+  ],
+  "confusion_counts": [
+    [
+      52,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      52,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      52,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      52,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      48
+    ]
+  ],
+  "scope": "Synthetic functionality demonstration only; no EnMAP data or manuscript performance claims",
+  "test_mean_iou": 1.0,
+  "comparison": "Integer labels/counts should agree in the pinned test environment; floating-point arrays may differ by numerical roundoff."
+}
